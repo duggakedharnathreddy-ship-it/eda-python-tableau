@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Generated outputs (regenerate with python src/eda_analysis.py)
+outputs/*.png
+outputs/*.csv
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
